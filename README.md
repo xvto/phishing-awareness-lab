@@ -44,7 +44,6 @@ phishing-awareness-lab/
 │
 └── portal-lab/
     ├── evidencias/
-    │   ├── README.md
     │   ├── portal.png
     │   ├── servidor.png
     │   └── evento.png
