@@ -42,17 +42,16 @@ O objetivo é compreender o funcionamento técnico de uma simulação de phishin
 ```text
 phishing-awareness-lab/
 │
-├── README.md
-│
-├── portal-lab/
-│   ├── index.html
-│   └── server.py
-│
-└── evidencias/
-    ├── README.md
-    ├── portal.png
-    ├── servidor.png
-    └── evento.png
+└── portal-lab/
+    ├── evidencias/
+    │   ├── README.md
+    │   ├── portal.png
+    │   ├── servidor.png
+    │   └── evento.png
+    │
+    ├── index.html
+    ├── server.py
+    └── README.md
 ```
 
 ## ⚙️ Como funciona
